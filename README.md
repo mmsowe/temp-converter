@@ -6,3 +6,6 @@ A simple command-line tool written in c++ that converts between Celsius to Fahre
 ```bash
 g++ converter.cpp -o converter
 ./converter
+
+- Support Celcius
+- Support Fehrenheit
